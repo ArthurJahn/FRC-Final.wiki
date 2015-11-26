@@ -24,6 +24,11 @@ Para utilizar um registro DNSSEC DS com a finalidade de vincular um Registrador 
 
 1- Configure os registros e a zona DNS no provedor de hospedagem DNS. Cada provedor de hospedagem possui o próprio sistema com interface para adicionar registros. Neste exemplo, foi criada uma nova zona em Dyn. Inc. e adicionado os registros A e AAAA.
 
+2- Ainda no provedor de hospedagem DNS, Assine o domínio com DNSSEC. Para tal os passos disponíveis em "http://www.internetsociety.org/deploy360/resources/how-to-sign-your-domain-with-dnssec-using-dyn-inc/". O resultado final é um domínio assinado com um registro DS.
+![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/dsrecord-example.jpg)
+
+3-
+
 ## Como configurar um cliente para DNSSEC?
 
 ## Resultados
