@@ -40,7 +40,7 @@ Ao verificar com a ferramenta de análise de DNSSEC "http://dnssec-debugger.veri
 
 ![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/dnssecanalyzer-dsrecord-missing.jpg)
 
-O problema é que não foi configurado ainda um Delegation Signer (DS) no _registrador_ que vincule nossa zona assinada DNSSEC na cadeia global de confiança. É necessário criar esse vínculo entre o DNSSEC-assindo _top-level domain (TLD)_
+O problema é que não foi configurado ainda um _Delegation Signer (DS)_ no _registrador_ que vincule nossa zona assinada DNSSEC na cadeia global de confiança. É necessário criar esse vínculo entre o DNSSEC-assindo _top-level domain (TLD)_
 
 ## Como configurar um cliente para DNSSEC?
 
