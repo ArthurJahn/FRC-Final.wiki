@@ -40,7 +40,19 @@ Ao verificar com a ferramenta de análise de DNSSEC "http://dnssec-debugger.veri
 
 ![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/dnssecanalyzer-dsrecord-missing.jpg)
 
-O problema é que não foi configurado ainda um _Delegation Signer (DS)_ no _registrador_ que vincule nossa zona assinada DNSSEC na cadeia global de confiança. É necessário criar esse vínculo entre o DNSSEC-assindo _top-level domain (TLD)_
+O problema é que não foi configurado ainda um _Delegation Signer (DS)_ no _registrador_ que vincule nossa zona assinada DNSSEC na cadeia global de confiança. É necessário criar esse vínculo entre o DNSSEC-assindo _top-level domain (TLD)_.
+
+4- Para finalizar a viculação, no _registrador_ adicione um registro DS copiando a informação fornecida pelo provedor de hospedagem DNS. O GKG.net fornece uma interface fácil para isto, que ao pressionar "add key" deve adicionar as informações de registro de DS: "http://www.internetsociety.org/deploy360/resources/how-to-sign-your-domain-with-dnssec-using-gkg-net/".
+
+![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/gkg-add-ds-record.jpg)
+
+Pela questão da latência ao propagar as alterações pela rede, é possível que apareça um aviso como da figura a seguir, avisando que o GKG.net não pode verificar se o registro DS está correto.
+
+![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/gkg-add-ds-warning.jpg)
+
+Após verificar novamente no provedor de hospedagem DNS, a checkbox deve ser marcada e pressionado o botão para adicionar o registro, então o resultado é um registro DS.
+
+5- 
 
 ## Como configurar um cliente para DNSSEC?
 
