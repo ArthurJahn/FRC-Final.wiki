@@ -52,7 +52,17 @@ Pela questão da latência ao propagar as alterações pela rede, é possível q
 
 Após verificar novamente no provedor de hospedagem DNS, a checkbox deve ser marcada e pressionado o botão para adicionar o registro, então o resultado é um registro DS.
 
-5- 
+![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/gkg-dsrecord.jpg)
+
+Então o GKG.net publica automaticamente o registro de DS e não resta mais nada a fazer.
+
+5- Novamente é possível verificar que o DNSSEC funcionar através da ferramenta de análise de DNSSEC "http://dnssec-debugger.verisignlabs.com/", mas lembre-se que pode levar alguns minutos para atualizar. Na imagem a seguir é possível ver o resultado do teste do tutorial.
+
+![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/dnssec-analyzer-dsrecord-success.jpg)
+
+Note que ao invés de utilizar um provedor de hospedagem DNS é possível operar o seu próprio _name server_ e fazer toda a assinatura DNSSEC no seu próprio sistema. Porém, independente de utilizer um serviço de provedor ou o seu próprio sistema é necessário verificar se o _registrador de domínio_ e o provedor de hospedagem DNS suporta DNSSEC. É possível verificar uma lista aqui: http://www.internetsociety.org/deploy360/resources/dnssec-registrars/ ou obter mais informações em: http://www.internetsociety.org/deploy360/resources/dnssec-registrars/
+
+Este tutorial foi utilizado e traduzido de: http://www.internetsociety.org/deploy360/resources/step-by-step-how-to-use-a-dnssec-ds-record-to-link-a-registar-to-a-dns-hosting-provider/
 
 ## Como configurar um cliente para DNSSEC?
 
