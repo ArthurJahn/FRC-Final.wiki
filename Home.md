@@ -28,9 +28,11 @@ Para utilizar um registro DNSSEC DS com a finalidade de vincular um Registrador 
 O resultado final é um domínio assinado com um registro DS.
 ![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/dsrecord-example.jpg)
 
-3- No registrador, mude os registros de _nameservers_ para o domínio para apontar para o _nameserver_ do provedor de hospedagem DNS. Novamente, cada registrador tem uma interface web ligeiramente diferente. A seguir é apresentada uma imagem de como o GKG.net permite que se altere os _nameservers_.
+3- No registrador, mude os registros de _name servers_ para o domínio para apontar para o _name server_ do provedor de hospedagem DNS. Novamente, cada registrador tem uma interface web ligeiramente diferente. A seguir é apresentada uma imagem de como o GKG.net permite que se altere os _name servers_.
 
 ![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/gkg-nameservers.jpg)
+
+Pode levar algum tempo para propagar as alterações pela estrutura do DNS. Durante a propagação pode ser que alguns clientes ainda recebam os registros de DNS dos _name servers_ antigos.
 
 ## Como configurar um cliente para DNSSEC?
 
