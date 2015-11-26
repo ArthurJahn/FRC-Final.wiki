@@ -20,7 +20,7 @@ O DNSSEC é baseado numa cadeia de confiança, onde inicialmente é validada a r
 
 Nesse exemplo foi utilizado o domínio “dnssec-test-gkg.com” registrado com o GKG.net e foram os hospedados os registros no Dyn, Inc.
 
-Para utilizar um registro DNSSEC DS com a finalidade de vincular um Registrador à um Provedor de Hospedagem DNS é necessário seguir os seguintes passos:
+Para utilizar um registro DNSSEC DS com a finalidade de vincular um _Registrador_ à um Provedor de Hospedagem DNS é necessário seguir os seguintes passos:
 
 1- Configure os registros e a zona DNS no provedor de hospedagem DNS. Cada provedor de hospedagem possui o próprio sistema com interface para adicionar registros. Neste exemplo, foi criada uma nova zona em Dyn. Inc. e adicionado os registros A e AAAA.
 
@@ -28,11 +28,13 @@ Para utilizar um registro DNSSEC DS com a finalidade de vincular um Registrador 
 O resultado final é um domínio assinado com um registro DS.
 ![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/dsrecord-example.jpg)
 
-3- No registrador, mude os registros de _name servers_ para o domínio para apontar para o _name server_ do provedor de hospedagem DNS. Novamente, cada registrador tem uma interface web ligeiramente diferente. A seguir é apresentada uma imagem de como o GKG.net permite que se altere os _name servers_.
+3- No _registrador_, mude os registros de _name servers_ para o domínio para apontar para o _name server_ do provedor de hospedagem DNS. Novamente, cada _registrador_ tem uma interface web ligeiramente diferente. A seguir é apresentada uma imagem de como o GKG.net permite que se altere os _name servers_.
 
 ![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/gkg-nameservers.jpg)
 
 Pode levar algum tempo para propagar as alterações pela estrutura do DNS. Durante a propagação pode ser que alguns clientes ainda recebam os registros de DNS dos _name servers_ antigos.
+
+Neste ponto já existe um domínio assinado com DNSSEC no provedor de hospedagem DNS. Além disso também foram alterados os registros no _registrador_ para apontar para o _name server_ do provedor de hospedagem DNS.
 
 ## Como configurar um cliente para DNSSEC?
 
