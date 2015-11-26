@@ -74,10 +74,10 @@ O DNSSEC estabelece um sistema de resolução de domínio de forma segura, adici
 
 Para facilitar a validação da assinatura, o DNSSEC adiciona alguns novos tipos de registro DNS:
 
-RRSIG - Contém a assinatura criptográfica
-DNSKEY - Contém a chave de assinatura pública
-DS - Contém o hash de um registro DNSKEY
-NSEC e NSEC3 - Para explícita negação de existência de um registro DNS
+* RRSIG - Contém a assinatura criptográfica
+* DNSKEY - Contém a chave de assinatura pública
+* DS - Contém o hash de um registro DNSKEY
+* NSEC e NSEC3 - Para explícita negação de existência de um registro DNS
 
 ### RRsets
 
