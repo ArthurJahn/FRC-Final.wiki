@@ -1,4 +1,4 @@
-o DNSSEC estabelece um sistema de resolução de domínio de forma segura, adicionando assinaturas criptográficas aos registros DNS existentes. Estas assinaturas digitais são armazenados em servidores DNS ao lado de tipos de registro comum, como A, AAAA, MX, CNAME, etc. Ao verificar uma assinatura associada, verifica-se se um registro de DNS solicitado provem de seu servidor de nomes com autoridade e não foi alterada pelo caminho, evitando um registro falso injetado em um ataque _man-in-the-middle_.
+O DNSSEC estabelece um sistema de resolução de domínio de forma segura, adicionando assinaturas criptográficas aos registros DNS existentes. Estas assinaturas digitais são armazenados em servidores DNS ao lado de tipos de registro comum, como A, AAAA, MX, CNAME, etc. Ao verificar uma assinatura associada, verifica-se se um registro de DNS solicitado provem de seu servidor de nomes com autoridade e não foi alterada pelo caminho, evitando um registro falso injetado em um ataque _man-in-the-middle_.
 
 Para facilitar a validação da assinatura, o DNSSEC adiciona alguns novos tipos de registro DNS:
 
@@ -42,3 +42,4 @@ Resumidamente, a resolução de nome de forma segura é realizada pelo cliente d
 4. Verifique se o RRSIG do DNSKEY RRset com o KSK público.
 
 ![Final](https://www.cloudflare.com/dnssec/how-dnssec-works/image_5.png)
+
