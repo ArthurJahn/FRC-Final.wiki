@@ -18,6 +18,12 @@ O DNSSEC é baseado numa cadeia de confiança, onde inicialmente é validada a r
 
 ## Como configurar um DS?
 
+Nesse exemplo foi utilizado o domínio “dnssec-test-gkg.com” registrado com o GKG.net e foram os hospedados os registros no Dyn, Inc.
+
+Para utilizar um registro DNSSEC DS com a finalidade de vincular um Registrador à um Provedor de Hospedagem DNS é necessário seguir os seguintes passos:
+
+1- Configure os registros e a zona DNS no provedor de hospedagem DNS. Cada provedor de hospedagem possui o próprio sistema com interface para adicionar registros. Neste exemplo, foi criada uma nova zona em Dyn. Inc. e adicionado os registros A e AAAA.
+
 ## Como configurar um cliente para DNSSEC?
 
 ## Resultados
