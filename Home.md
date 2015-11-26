@@ -16,6 +16,10 @@ O DNSSEC é baseado numa cadeia de confiança, onde inicialmente é validada a r
 
 ## Como rodar o sistema?
 
+O ecosistema desenvolvido nesse projeto, tem como base a utilização de máquinas [vagrants](https://www.vagrantup.com/). Para a configuração do ambiente, é necessário a instalação do vagrant - Disponível [aqui](https://www.vagrantup.com/downloads.html) - e do virtual box disponível [aqui](https://www.virtualbox.org/wiki/Downloads). 
+
+Com as dependências instaladas, execute o arquivo _quick_start_ encontrado na pasta _vagrant_. Esse executável irá inicializar um servidor DNS seguro configurando a zona _redesfga.com_, uma servidor apache para onde a zona configurada aponta e um cliente que realizará uma requisição de resolução de nome ao servidor DNS. O resultado da requisição é encontrado no arquivo _dnssec.log_ na pasta _vagrant_
+
 ## Como configurar um DS?
 
 Nesse exemplo foi utilizado o domínio “dnssec-test-gkg.com” registrado com o GKG.net e foram os hospedados os registros no Dyn, Inc.
