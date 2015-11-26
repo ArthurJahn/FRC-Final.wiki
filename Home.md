@@ -36,6 +36,12 @@ Pode levar algum tempo para propagar as alterações pela estrutura do DNS. Dura
 
 Neste ponto já existe um domínio assinado com DNSSEC no provedor de hospedagem DNS. Além disso também foram alterados os registros no _registrador_ para apontar para o _name server_ do provedor de hospedagem DNS.
 
+Ao verificar com a ferramenta de análise de DNSSEC "http://dnssec-debugger.verisignlabs.com/dnssec-test-gkg.com" é possível encontrar um problema:
+
+![](http://www.internetsociety.org/deploy360/wp-content/uploads/2012/01/dnssecanalyzer-dsrecord-missing.jpg)
+
+O problema é que não foi configurado ainda um Delegation Signer (DS) no _registrador_ que vincule nossa zona assinada DNSSEC na cadeia global de confiança. É necessário criar esse vínculo entre o DNSSEC-assindo _top-level domain (TLD)_
+
 ## Como configurar um cliente para DNSSEC?
 
 ## Resultados
